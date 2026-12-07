@@ -39,7 +39,8 @@ check-web: web/node_modules ## Fail if the committed web/dist is stale
 	  { git status --short -- web/dist; echo "web/dist is out of date: run make web and commit it"; exit 1; }
 
 ##@ Build
-web: web/dist/index.html ## Build the web app into web/dist
+web: web/node_modules ## Build the web app into web/dist (always rebuilds)
+	pnpm --dir web build
 
 build: $(BIN) ## Build the single binary for this machine
 
