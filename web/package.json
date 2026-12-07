@@ -15,7 +15,7 @@
     "dompurify": "3.5.1",
     "fzf": "0.5.2",
     "marked": "18.2.0",
-    "preact": "11.2.0",
+    "preact": "11.3.0",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
