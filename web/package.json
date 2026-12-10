@@ -14,7 +14,7 @@
     "daisyui": "5.8.3",
     "dompurify": "3.5.1",
     "fzf": "0.5.2",
-    "marked": "18.4.0",
+    "marked": "18.4.1",
     "preact": "11.3.0",
     "tailwindcss": "^4.3.5"
   },
