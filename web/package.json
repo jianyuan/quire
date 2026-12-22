@@ -12,7 +12,7 @@
     "@fontsource-variable/literata": "^5.3.0",
     "@fontsource/ibm-plex-mono": "^5.3.0",
     "daisyui": "5.8.3",
-    "dompurify": "3.5.1",
+    "dompurify": "3.5.2",
     "fzf": "0.5.2",
     "marked": "18.4.2",
     "preact": "11.3.0",
