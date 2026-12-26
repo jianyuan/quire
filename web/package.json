@@ -8,9 +8,9 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@fontsource-variable/atkinson-hyperlegible-next": "^5.3.0",
-    "@fontsource-variable/literata": "^5.3.0",
-    "@fontsource/ibm-plex-mono": "^5.3.0",
+    "@fontsource-variable/atkinson-hyperlegible-next": "^6.0.0",
+    "@fontsource-variable/literata": "^6.0.0",
+    "@fontsource/ibm-plex-mono": "^6.0.0",
     "daisyui": "5.8.3",
     "dompurify": "3.5.2",
     "fzf": "0.5.2",
