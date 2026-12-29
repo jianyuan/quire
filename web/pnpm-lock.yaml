@@ -190,7 +190,7 @@ importers:
         version: 6.0.0
       '@fontsource-variable/literata':
         specifier: ^6.0.0
-        version: 6.0.1
+        version: 6.0.2
       '@fontsource/ibm-plex-mono':
         specifier: ^6.0.0
         version: 6.0.1
@@ -231,8 +231,8 @@ packages:
   '@fontsource-variable/atkinson-hyperlegible-next@6.0.0':
     resolution: {integrity: sha512-M9xWukv2Kd9AdsxTAsU7DlKJxhOz2qFlGgrinkBxEWAD/IO0YUWUo3rHmQfWO+YWwPiNgd3YN9NsVs6/+NvN4w==}
 
-  '@fontsource-variable/literata@6.0.1':
-    resolution: {integrity: sha512-o0hn2H+rGdjZA6ynW99fGfvxlP3BxlXoQUy0xIVgCkSHPNSuU/jN+h67er5eYgQTI9Vxc6mB6UCvKt4C4/8+fA==}
+  '@fontsource-variable/literata@6.0.2':
+    resolution: {integrity: sha512-rKauGgAFYiDh+6QVd1tsgCCiWJJWBtUpB60Etuh+CkHChJeHwmCxSjZV+pfXD8OjS6qz7B1nI+EvyNYc5OeOOQ==}
 
   '@fontsource/ibm-plex-mono@6.0.1':
     resolution: {integrity: sha512-toZqdB27XPNgxVFgI9Tb+plJW+bYpppIKFObbFZCG31Vf5RC3e5xvRK1n7vxTTVGf3Z7qfHvFmTZ/GaawWpY5w==}
@@ -814,7 +814,7 @@ snapshots:
 
   '@fontsource-variable/atkinson-hyperlegible-next@6.0.0': {}
 
-  '@fontsource-variable/literata@6.0.1': {}
+  '@fontsource-variable/literata@6.0.2': {}
 
   '@fontsource/ibm-plex-mono@6.0.1': {}
 
