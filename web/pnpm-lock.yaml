@@ -187,13 +187,13 @@ importers:
     dependencies:
       '@fontsource-variable/atkinson-hyperlegible-next':
         specifier: ^6.0.0
-        version: 6.0.0
+        version: 6.0.1
       '@fontsource-variable/literata':
         specifier: ^6.0.0
-        version: 6.0.2
+        version: 6.0.3
       '@fontsource/ibm-plex-mono':
         specifier: ^6.0.0
-        version: 6.0.1
+        version: 6.0.2
       daisyui:
         specifier: 5.8.3
         version: 5.8.3
@@ -228,14 +228,14 @@ importers:
 
 packages:
 
-  '@fontsource-variable/atkinson-hyperlegible-next@6.0.0':
-    resolution: {integrity: sha512-M9xWukv2Kd9AdsxTAsU7DlKJxhOz2qFlGgrinkBxEWAD/IO0YUWUo3rHmQfWO+YWwPiNgd3YN9NsVs6/+NvN4w==}
+  '@fontsource-variable/atkinson-hyperlegible-next@6.0.1':
+    resolution: {integrity: sha512-otWIsmqLws0zFW/rWBAbwx4O12u3w+Q9qqY8O63YOGrmVGxJ02bdqBLsbxsI4L6jZdq8tbd+9XwxB56tr8/QaA==}
 
-  '@fontsource-variable/literata@6.0.2':
-    resolution: {integrity: sha512-rKauGgAFYiDh+6QVd1tsgCCiWJJWBtUpB60Etuh+CkHChJeHwmCxSjZV+pfXD8OjS6qz7B1nI+EvyNYc5OeOOQ==}
+  '@fontsource-variable/literata@6.0.3':
+    resolution: {integrity: sha512-WEN+d/U9qlnGgQKlkqvzsGt8/g597AjN5rz2zWXiFykJFkqBV3yndy9kJjsE/o7BgU6mqcikxcv9/wrtIuZJ9A==}
 
-  '@fontsource/ibm-plex-mono@6.0.1':
-    resolution: {integrity: sha512-toZqdB27XPNgxVFgI9Tb+plJW+bYpppIKFObbFZCG31Vf5RC3e5xvRK1n7vxTTVGf3Z7qfHvFmTZ/GaawWpY5w==}
+  '@fontsource/ibm-plex-mono@6.0.2':
+    resolution: {integrity: sha512-V/9XUpu/iwziyfqqoXkUIaj5ZtlEqXOazKImPg9WSL2vlx4GK1zUhSgnquJuv8S4f+FGAl9YdQCBsa16OR0sig==}
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -812,11 +812,11 @@ packages:
 
 snapshots:
 
-  '@fontsource-variable/atkinson-hyperlegible-next@6.0.0': {}
+  '@fontsource-variable/atkinson-hyperlegible-next@6.0.1': {}
 
-  '@fontsource-variable/literata@6.0.2': {}
+  '@fontsource-variable/literata@6.0.3': {}
 
-  '@fontsource/ibm-plex-mono@6.0.1': {}
+  '@fontsource/ibm-plex-mono@6.0.2': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
