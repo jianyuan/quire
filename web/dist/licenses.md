@@ -1,6 +1,6 @@
 # Web app dependencies
 
-## @fontsource-variable/atkinson-hyperlegible-next 6.0.0 (OFL-1.1)
+## @fontsource-variable/atkinson-hyperlegible-next 6.0.1 (OFL-1.1)
 
 Copyright 2020-2024 The Atkinson Hyperlegible Next Project Authors (https://github.com/googlefonts/atkinson-hyperlegible-next)
 
@@ -96,7 +96,7 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
-## @fontsource-variable/literata 6.0.2 (OFL-1.1)
+## @fontsource-variable/literata 6.0.3 (OFL-1.1)
 
 Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)
 
@@ -192,7 +192,7 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
-## @fontsource/ibm-plex-mono 6.0.1 (OFL-1.1)
+## @fontsource/ibm-plex-mono 6.0.2 (OFL-1.1)
 
 Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
 
