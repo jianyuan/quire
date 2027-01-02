@@ -96,7 +96,7 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
-## @fontsource-variable/literata 6.0.3 (OFL-1.1)
+## @fontsource-variable/literata 6.0.4 (OFL-1.1)
 
 Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)
 
